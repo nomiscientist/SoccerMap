@@ -7,6 +7,8 @@ Reads outputs/<match>/ only and writes nothing. Ends with a list of problems per
 """
 from __future__ import annotations
 
+import utils.transport
+import utils.session
 import argparse
 from pathlib import Path
 

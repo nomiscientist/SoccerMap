@@ -50,14 +50,11 @@ htmlcov/
 .ipynb_checkpoints/
 
 # --- Secrets and local settings ---
-.env
-.env.*
 *.key
 *.pem
 .claude/settings.local.json
 
 # --- Editors and OS ---
-.vscode/
 .idea/
 *.swp
 *~
@@ -78,3 +75,5 @@ scratch/
 *.docx
 notes/
 file_descriptions.txt
+config.bat
+node_modules
